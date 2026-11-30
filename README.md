@@ -19,8 +19,11 @@ This repo contains the evidence from the OpenSearch Activity
 
 Queries by console:
 1. Query Get 1
+
 curl -u admin:TuPasswordSegura123! -k -X GET "https://localhost:9200/opensearch_dashboards_sample_data_ecommerce/_search?size=1&pretty"
+
 Response:
+```json
 {
   "took" : 10,
   "timed_out" : false,
@@ -46,11 +49,15 @@ Response:
     ]
   }
 }
+```
 
-2. Query Count
+3. Query Count
+
 curl -u admin:TuPasswordSegura123! -k -X GET "https://localhost:9200/opensearch_dashboards_sample_data_ecommerce/_count?pretty"
 
+
 Response
+```json
 {
   "count" : 4675,
   "_shards" : {
@@ -60,11 +67,15 @@ Response
     "failed" : 0
   }
 }
+```
    
 3. Query Mapping
+
 curl -u admin:TuPasswordSegura123! -k -X GET "https://localhost:9200/opensearch_dashboards_sample_data_ecommerce/_mapping?pretty"
 
 Response
+
+```json
 {
   "opensearch_dashboards_sample_data_ecommerce" : {
     "mappings" : {
@@ -273,12 +284,15 @@ Response
     }
   }
 }
-
+```
 
 4. Query Faceted Search
+
 curl -u admin:TuPasswordSegura123! -k -X GET "https://localhost:9200/opensearch_dashboards_sample_data_ecommerce/_settings?pretty"
 
 Response
+
+```json
 {
   "opensearch_dashboards_sample_data_ecommerce" : {
     "settings" : {
@@ -299,3 +313,4 @@ Response
     }
   }
 }
+```
